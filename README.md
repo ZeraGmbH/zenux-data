@@ -1,10 +1,8 @@
-
 zenux-data
 ==========
 
-
 This is a set of documents describing SCPI interface on MT310s2 and COM5003 devices.
-These documents are created with operating system version: **release-4.10.3**
+These documents are created with operating system version: **release-4.10.4**
 ## SCPI Interface Descriptions
 
 
@@ -31,6 +29,7 @@ For details on changes in SCPI check [here](https://ZeraGmbH.github.io/zenux-dat
 
 Following are the links to previously archived versions. When clicked upon, a zip file will be downloaded.
 It is important to maintain the folder structure while unzipping this file.
+- [release-4.10.3](https://zeragmbh.github.io/zenux-data/scpi-documentation/archive/release-4.10.3.zip)
 - [release-4.10.2](https://zeragmbh.github.io/zenux-data/scpi-documentation/archive/release-4.10.2.zip)
 - [release-4.10.1](https://zeragmbh.github.io/zenux-data/scpi-documentation/archive/release-4.10.1.zip)
 - [release-4.10.0](https://zeragmbh.github.io/zenux-data/scpi-documentation/archive/release-4.10.0.zip)
